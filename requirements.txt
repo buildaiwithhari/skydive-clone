@@ -1,0 +1,9 @@
+langchain
+langchain-groq
+langgraph
+groq
+pyautogui
+pillow
+sounddevice
+numpy
+python-dotenv
